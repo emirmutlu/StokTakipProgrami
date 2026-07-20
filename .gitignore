@@ -1,0 +1,46 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Application runtime data
+data/
+images/products/
+reports/
+backups/
+developer_archives/
+
+# Generated databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Generated documents and archives
+*.xlsx
+*.xls
+*.pdf
+*.zip
+
+# Windows and operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
